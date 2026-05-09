@@ -45,9 +45,9 @@
 .logo {
   display: block;
   width: 100%;
-  max-width: 360px;
+  max-width: 140px;
   height: auto;
-  margin: 0 auto 40px;
+  margin: 0 auto 24px;
 }
 
 .badge {
@@ -158,8 +158,8 @@
   }
 
   .logo {
-    max-width: 260px;
-    margin-bottom: 28px;
+    max-width: 110px;
+    margin-bottom: 20px;
   }
 
   .badge {

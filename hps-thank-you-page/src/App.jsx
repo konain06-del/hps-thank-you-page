@@ -21,8 +21,9 @@ function App() {
         <p className="eyebrow">Hydra Pool Services</p>
         <h1>Thank You</h1>
         <p className="lede">
-          Thank you for trusting Hydra Pool Services! We truly appreciate you
-          reaching out to us.
+          Thanks for choosing Hydra Pool Services — crystal-clear pool care, week
+          after week. We've received your request and a member of our team will
+          reach out shortly to get you scheduled.
         </p>
 
         <a className="cta" href="https://www.hydrapoolservices.com">
